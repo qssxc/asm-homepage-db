@@ -78,11 +78,11 @@ header #branding h1 {
     display: flex;
 }
 
-#profile {
-    padding: 20px;
-    background: #00fbff;
-    margin-top: 20px;
-    display: flex;
+.profile {
+    font-weight: bold;
+    font-style: italic;
+    padding: 10px;
+    color: #00fbff;
 }
 
 #main-content article {
